@@ -39,8 +39,8 @@ maps to Series in Launchpad, container for Release
 * description <-- Summary
 * status(options: EXPERIMENTAL, DEVELOPMENT, FROZEN, CURRENT, SUPPORTED, OBSOLETE, FUTURE) <-- Status
 * is_development_focus
-* branch
-* url_pattern
+* branch  <-- Branch
+* url_pattern <-- Release URL pattern
 
 ## Discussion
 The status in Launchpad did not really match our understanding of Status (is this Series getting Bugfix releases, hotfixes), also it did not reflect terms like "Stable" / "Old Stable"
@@ -49,6 +49,25 @@ The status in Launchpad did not really match our understanding of Status (is thi
 # Release
 maps Milestone + Release which is a 1:1 Connection.
 
+## Launchpad Fields Milestone
+
+* Name*
+* Code name
+* Active 
+* Date Targeted
+* Tags
+* Summary
+* Series
+
+## Launchpad Fields Release
+
+* Milestone for this release*
+* Keep Milestone active
+* Date released*
+* Release notes (reST Input)
+* Changelog (reST Input)
+
+## Plone Fields / Schema
 * Title*
 * Codename
 * active(bool)
@@ -56,4 +75,6 @@ maps Milestone + Release which is a 1:1 Connection.
 * tags
 * description
 
+## Discussion
 
+As Milestone and Releases go one in one on Launchpad we should combine them. 
