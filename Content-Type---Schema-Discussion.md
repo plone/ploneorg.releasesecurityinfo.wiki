@@ -18,13 +18,33 @@ maps to Launchpad Project, container for ReleaseSeries
 # ReleaseSeries
 maps to Series in Launchpad, container for Release
 
-* Title*
-* display_name*
-* description
-* status(options: EXPERIMENTAL, DEVELOPMENT, FROZEN, CURRENT, SUPPORTED, OBSOLETE, FUTURE)
+## Launchpad Fields
+
+* Name*
+* Summary*
+* Status
+  * EXPERIMENTAL : Experimental
+  * DEVELOPMENT : Active Development
+  * FROZEN : Pre-release Freeze
+  * CURRENT : Current Stable Release
+  * SUPPORTED : Supported
+  * OBSOLETE : Obsolete
+  * FUTURE : Future
+* Branch (Link in Bazaar, always empty on Plone)
+* Release URL pattern (not used for Plone)
+
+## Plone Fields / Schema
+* Title*  <-- Name
+* display_name* 
+* description <-- Summary
+* status(options: EXPERIMENTAL, DEVELOPMENT, FROZEN, CURRENT, SUPPORTED, OBSOLETE, FUTURE) <-- Status
 * is_development_focus
 * branch
 * url_pattern
+
+## Discussion
+The status in Launchpad did not really match our understanding of Status (is this Series getting Bugfix releases, hotfixes), also it did not reflect terms like "Stable" / "Old Stable"
+
 
 # Release
 maps Milestone + Release which is a 1:1 Connection.
