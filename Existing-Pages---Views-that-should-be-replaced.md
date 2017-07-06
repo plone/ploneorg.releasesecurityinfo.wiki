@@ -1,5 +1,3 @@
-# Existing Pages / Views that should be replaced
-
 * http://plone.org - Front Page
   [[images/frontpage.png]]
 
