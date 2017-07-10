@@ -53,7 +53,6 @@ maps Milestone + Release which is a 1:1 Connection.
 
 * Name*
 * Code name
-* Active 
 * Date Targeted
 * Tags
 * Summary
@@ -62,18 +61,22 @@ maps Milestone + Release which is a 1:1 Connection.
 ## Launchpad Fields Release
 
 * Milestone for this release*
-* Keep Milestone active
 * Date released*
 * Release notes (reST Input)
 * Changelog (reST Input)
 
 ## Plone Fields / Schema
+
 * Title*
 * Codename
-* active(bool)
-* release date
+* target date
+* release date*
 * tags
-* description
+* summary
+* series
+* release notes
+* change log
+
 
 ## Discussion
 
