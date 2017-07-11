@@ -1,0 +1,8 @@
+* [[images/frontpage.png]]
+  [[images/frontpage_snippet.png]]
+* [[images/release_folder.png]]
+* [[images/release.png]]
+* [[images/launchpad_timeline.png]]
+* [[images/hotfix_listing.png]]
+* [[images/hotfix.png]]
+* [[images/vulnerability.png]]
